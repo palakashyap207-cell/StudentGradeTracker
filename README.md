@@ -1,34 +1,38 @@
-Student Grade Tracker – CodeAlpha Internship
+Student Grade Tracker
 
 A console-based Java application developed as part of my CodeAlpha Java Programming Internship.
 
 Project Overview
 
-The Student Grade Tracker allows users to add and manage student records, store subject-wise marks, and generate performance summaries.
+The Student Grade Tracker is a menu-driven application that allows users to add student records, store subject-wise marks, and analyze student performance.
 
 Features
 
-- Add student details (ID and Name).
-- Store subject-wise marks using ArrayList.
-- Calculate average marks.
-- Find highest and lowest marks.
-- Display individual student records.
+- Add student details including ID and name.
+- Store marks for multiple subjects.
+- Calculate average marks for each student.
+- Find the highest and lowest marks.
+- Display all student records.
 - Generate a class summary.
-- Menu-driven console interface.
+- Prevent duplicate student IDs.
+- Validate marks within the range of 0–100.
 
 Technologies Used
 
 - Java
 - Object-Oriented Programming (OOP)
 - ArrayList
+- Scanner Class
 - IntelliJ IDEA
 
-How to Run
+Concepts Implemented
 
-1. Clone or download this repository.
-2. Open the project in IntelliJ IDEA.
-3. Run "StudentGradeTracker.java".
-4. Follow the menu displayed in the console.
+- Classes and Objects
+- Constructors
+- Methods
+- ArrayList
+- Loops and Conditional Statements
+- User Input Handling
 
 Project Structure
 
@@ -37,12 +41,20 @@ StudentGradeTracker/
     ├── Student.java
     └── StudentGradeTracker.java
 
-Internship
+How to Run
 
-Domain: Java Programming
+1. Clone or download this repository.
+2. Open the project in IntelliJ IDEA.
+3. Open "StudentGradeTracker.java".
+4. Run the main method.
+5. Follow the menu options displayed in the console.
+
+Internship Details
+
 Organization: CodeAlpha
-Task: Task 1 – Student Grade Tracker
+Domain: Java Programming
+Task: Student Grade Tracker
 
 ---
 
-Developed as part of my Java Programming Internship at CodeAlpha.
+Developed as part of my learning journey in Java programming and software development.
